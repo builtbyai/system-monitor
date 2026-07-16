@@ -1,0 +1,105 @@
+
+.disk-section {
+  background: transparent;
+}
+
+.disk-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 14px;
+}
+
+.disk-subtitle {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.disk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.disk-card {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 8px;
+}
+
+.disk-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.disk-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.disk-letter {
+  font-size: 1.2rem;
+}
+
+.disk-health {
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid transparent;
+}
+
+.disk-card.ok .disk-health {
+  color: var(--green);
+  border-color: rgba(63, 185, 80, 0.4);
+}
+
+.disk-card.warning .disk-health {
+  color: var(--yellow);
+  border-color: rgba(210, 153, 34, 0.4);
+}
+
+.disk-card.critical .disk-health {
+  color: var(--red);
+  border-color: rgba(248, 81, 73, 0.4);
+}
+
+.disk-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.disk-bar {
+  height: 8px;
+  background: #1f2634;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.disk-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.disk-usage {
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.disk-model {
+  font-size: 0.8rem;
+  color: #6f7c95;
+  border-top: 1px solid #222b3b;
+  padding-top: 6px;
+}

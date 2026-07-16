@@ -1,0 +1,62 @@
+
+.alerts-panel {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  min-height: 280px;
+}
+
+.alerts-panel h3 {
+  margin: 0 0 6px;
+}
+
+.alerts-panel p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.alerts-list {
+  display: grid;
+  gap: 12px;
+}
+
+.alert-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-1);
+}
+
+.alert-level {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.alert-message {
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
+
+.alert-time {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.alert-item.warning {
+  border-left: 4px solid var(--yellow);
+}
+
+.alert-item.critical {
+  border-left: 4px solid var(--red);
+}
+
+.alert-item.info {
+  border-left: 4px solid var(--accent);
+}

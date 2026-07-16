@@ -1,0 +1,33 @@
+
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.stats-card {
+  background: linear-gradient(140deg, rgba(88, 166, 255, 0.15), rgba(22, 27, 34, 0.8));
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.stats-label {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.stats-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.stats-trend {
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin-top: 6px;
+}

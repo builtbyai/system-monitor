@@ -1,0 +1,152 @@
+
+.network-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.activity-badge {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.activity-badge.active {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--accent-green);
+}
+
+.badge-pulse {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-green);
+  border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.network-speeds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.speed-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.speed-item svg {
+  width: 24px;
+  height: 24px;
+}
+
+.speed-item.download svg {
+  color: var(--accent-cyan);
+}
+
+.speed-item.upload svg {
+  color: var(--accent-purple);
+}
+
+.speed-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.speed-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.speed-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: 'Courier New', monospace;
+}
+
+.network-canvas {
+  width: 100%;
+  height: 100px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.adapters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.adapters-title {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.adapter-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.adapter-icon {
+  width: 32px;
+  height: 32px;
+  background: rgba(59, 130, 246, 0.15);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-blue);
+}
+
+.adapter-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.adapter-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.adapter-name {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.adapter-ip {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: 'Courier New', monospace;
+}
+
+.adapter-speed {
+  font-size: 0.75rem;
+  color: var(--accent-cyan);
+  padding: 2px 8px;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: 6px;
+}

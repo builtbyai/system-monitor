@@ -1,0 +1,59 @@
+
+.activity-table {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.activity-table h3 {
+  margin: 0 0 12px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #222b3b;
+}
+
+th {
+  color: var(--muted);
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+.status-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status-pill.complete {
+  background: rgba(63, 185, 80, 0.2);
+  color: var(--green);
+}
+
+.status-pill.running {
+  background: rgba(88, 166, 255, 0.2);
+  color: var(--accent);
+}
+
+.status-pill.queued {
+  background: rgba(210, 153, 34, 0.2);
+  color: var(--yellow);
+}

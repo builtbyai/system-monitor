@@ -1,0 +1,159 @@
+
+.startup-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.startup-stats {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.startup-stat {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.startup-stat.enabled {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.startup-stat.disabled {
+  background: rgba(100, 116, 139, 0.1);
+  border: 1px solid var(--border-color);
+}
+
+.stat-count {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.startup-stat.enabled .stat-count {
+  color: var(--accent-green);
+}
+
+.startup-stat.disabled .stat-count {
+  color: var(--text-muted);
+}
+
+.stat-text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.apps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.app-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.app-item:hover {
+  border-color: var(--accent-cyan);
+}
+
+.app-item.disabled {
+  opacity: 0.6;
+}
+
+.app-icon {
+  width: 36px;
+  height: 36px;
+  background: rgba(59, 130, 246, 0.15);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-blue);
+}
+
+.app-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.app-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.app-name {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.app-impact {
+  font-size: 0.6rem;
+  padding: 2px 6px;
+  border: 1px solid;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.app-command {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-family: 'Courier New', monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toggle-btn {
+  width: 44px;
+  height: 24px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.on {
+  background: var(--accent-green);
+  border-color: var(--accent-green);
+}
+
+.toggle-slider {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.toggle-btn.on .toggle-slider {
+  transform: translateX(20px);
+}
